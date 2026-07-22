@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competition Still"
+  short_description: "将赛事文章整理为原文归档与可核验完整信息卡 PDF"
+  default_prompt: "使用 $competition-still 将赛事公众号链接或正文整理为原文归档 PDF 和赛事信息卡 PDF。"
